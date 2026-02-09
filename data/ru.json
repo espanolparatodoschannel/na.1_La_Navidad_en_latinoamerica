@@ -8,168 +8,168 @@
   "conectores_logicos": [
     {
       "termino": "Но",
-      "explicacion": "Союз противопоставления или противопоставления. Вводит идею, которая противоречит или уточняет ранее сказанное.",
-      "ejemplo": "Но на самом деле картина гораздо, гораздо сложнее."
+      "explicacion": "Противопоставительный или уступительный союз. Вводит идею, которая противоречит или уточняет сказанное ранее.",
+      "ejemplo": "Когда думаешь о Рождестве... это праздник 24 декабря. Но на самом деле картина гораздо сложнее."
     },
     {
       "termino": "И",
-      "explicacion": "Союз сложения или суммирования. Объединяет похожие элементы или идеи.",
-      "ejemplo": "Вера, история и ритуалы, которых больше нигде не увидишь."
+      "explicacion": "Соединительный или присоединительный союз. Добавляет похожую информацию или продолжает основную мысль.",
+      "ejemplo": "Вера, история и ритуалы, которых больше нигде не увидишь. И чтобы понять всю эту мозаику, есть ключевое слово."
     },
     {
-      "termino": "Потому что",
-      "explicacion": "Союз причины или основания. Вводит объяснение чего-либо.",
-      "ejemplo": "Потому что не везде подарки приносит Санта-Клаус."
+      "termino": "Например",
+      "explicacion": "Союз, который вводит конкретный пример, чтобы проиллюстрировать или объяснить общее утверждение.",
+      "ejemplo": "И говоря о начале сезона, некоторые из них довольно интенсивные. Например, в Гватемале..."
     },
     {
       "termino": "То есть",
-      "explicacion": "Союз объяснения или переформулировки. Используется для уточнения или пояснения сказанного.",
-      "ejemplo": "То есть, это была жесткая стратегия евангелизации, которая породила такие вещи, как посады."
-    },
-    {
-      "termino": "Итак",
-      "explicacion": "Союз следствия или заключения. Указывает на вывод или результат чего-либо.",
-      "ejemplo": "Итак, мы увидели всё что угодно."
+      "explicacion": "Пояснительный союз или союз переформулировки. Используется для уточнения, объяснения или перефразирования сказанного другими словами.",
+      "ejemplo": "...праздновали рождение своего бога войны... То есть, это была жесткая стратегия евангелизации."
     },
     {
       "termino": "Так что",
-      "explicacion": "Союз следствия. Вводит результат или эффект предыдущего действия.",
-      "ejemplo": "Так что многие семьи, особенно из среднего класса, приняли обе фигуры."
+      "explicacion": "Следственный союз. Указывает на следствие или логический результат ранее упомянутого.",
+      "ejemplo": "Торговцы поняли кое-что очень простое... Так что многие семьи... приняли обе фигуры."
+    },
+    {
+      "termino": "Итак",
+      "explicacion": "Заключительный или обобщающий союз. Обозначает вывод или переход к итогу или заключительным размышлениям.",
+      "ejemplo": "Итак, мы увидели всё. От сжигания дьявола... до битв между Сантой и волхвами..."
     }
   ],
   "verbos": [
     {
-      "termino": "думать",
-      "explicacion": "Глагол, обозначающий процесс размышления или обдумывания чего-либо в уме.",
-      "ejemplo": "Когда думаешь о Рождестве в Латинской Америке..."
+      "termino": "исследовать",
+      "explicacion": "Переходный глагол. Означает изучать, исследовать или подробно рассматривать тему или место.",
+      "ejemplo": "Сегодня мы исследуем мозаику традиций."
     },
     {
-      "termino": "праздновать",
-      "explicacion": "Глагол, означающий отмечать событие праздничными мероприятиями или ритуалами.",
-      "ejemplo": "...могут продолжать праздновать в эту дату, но теперь будут праздновать вот это другое."
+      "termino": "смешивают",
+      "explicacion": "Переходный глагол. Означает сочетать или соединять различные элементы.",
+      "ejemplo": "...традиции, которые... смешивают всё подряд. Веру, историю и ритуалы..."
     },
     {
-      "termino": "начинаться",
-      "explicacion": "Глагол, обозначающий начало действия или процесса.",
-      "ejemplo": "...некоторые довольно интенсивные. Например, в Гватемале Рождество начинается не с колядок..."
+      "termino": "преобразовала",
+      "explicacion": "Переходный глагол. Означает изменить форму, облик или природу заметным образом.",
+      "ejemplo": "Это была колумбийская монахиня... которая... её преобразовала."
     },
     {
-      "termino": "понимать",
-      "explicacion": "Глагол, означающий осознавать или улавливать смысл чего-либо.",
-      "ejemplo": "И чтобы понять всю эту мозаику, есть ключевое слово."
+      "termino": "спровоцировало",
+      "explicacion": "Переходный глагол. Означает вызывать, порождать что-либо, обычно эффект или реакцию.",
+      "ejemplo": "В Мексике появление Санта-Клауса... спровоцировало лобовое столкновение с волхвами."
     },
     {
-      "termino": "смешивать",
-      "explicacion": "Глагол, означающий сочетать или объединять различные элементы.",
-      "ejemplo": "...которые, ну, смешивают всё что угодно. Вера, история и ритуалы..."
+      "termino": "сосуществует",
+      "explicacion": "Непереходный глагол. Означает жить вместе с другими или мирно сосуществовать.",
+      "ejemplo": "Сегодня рождественская ёлка прекрасно сосуществует с традиционным вертепом."
     },
     {
-      "termino": "преобразовывать",
-      "explicacion": "Глагол, означающий изменять форму, вид или сущность.",
-      "ejemplo": "...преобразовала её. То есть, она добавила музыку, более радостный тон..."
+      "termino": "сохраняться",
+      "explicacion": "Возвратный глагол. Означает сохраняться, удерживаться, оставаться без изменений или ущерба.",
+      "ejemplo": "Какие ключевые элементы... удаётся сохранить?"
     }
   ],
   "adjetivos": [
     {
       "termino": "сложный",
-      "explicacion": "Прилагательное, описывающее что-либо со множеством взаимосвязанных частей, трудное для понимания или анализа.",
-      "ejemplo": "Но на самом деле картина гораздо, гораздо сложнее."
+      "explicacion": "Качественное прилагательное. Описывает нечто, состоящее из множества взаимосвязанных элементов, поэтому трудное для понимания.",
+      "ejemplo": "Но на самом деле это картина гораздо, гораздо более сложная."
     },
     {
-      "termino": "сильный",
-      "explicacion": "Прилагательное, указывающее на интенсивность, прочность или большое присутствие.",
-      "ejemplo": "Здесь уже были очень сильные индейские, африканские верования."
-    },
-    {
-      "termino": "невероятный",
-      "explicacion": "Прилагательное, выражающее нечто настолько необычное, что в это трудно поверить.",
-      "ejemplo": "Но пример, который мне кажется невероятным, — это Мексика."
-    },
-    {
-      "termino": "жёсткий",
-      "explicacion": "Разговорное прилагательное, обозначающее нечто очень интенсивное, впечатляющее или крайнее.",
-      "ejemplo": "То есть, это была жесткая стратегия евангелизации, которая породила такие вещи, как посады."
-    },
-    {
-      "termino": "аскетичный",
-      "explicacion": "Прилагательное, описывающее нечто простое, без излишеств и украшений, иногда суровое.",
-      "ejemplo": "Оригинальная версия XVIII века... была очень аскетичной."
+      "termino": "суровая",
+      "explicacion": "Качественное прилагательное. Описывает нечто простое, без украшений, строгое или предполагающее лишения.",
+      "ejemplo": "Да, да. Она была очень суровой."
     },
     {
       "termino": "светский",
-      "explicacion": "Прилагательное, относящееся к нерелигиозному, гражданскому или мирскому.",
-      "ejemplo": "...есть Уругвай, очень светская страна, где официально 25 декабря — День семьи."
+      "explicacion": "Качественное прилагательное. Связанный с мирским, нерелигиозным, или отделённый от религиозного влияния.",
+      "ejemplo": "А на другом конце спектра у тебя Уругвай, очень светская страна..."
+    },
+    {
+      "termino": "инклюзивный",
+      "explicacion": "Качественное прилагательное. Который включает или учитывает всех, без различий или исключений.",
+      "ejemplo": "Они убирают религиозную составляющую, чтобы сделать его более инклюзивным."
+    },
+    {
+      "termino": "глобализированный",
+      "explicacion": "Качественное прилагательное. Связанный с глобализацией, то есть всемирной взаимосвязью в экономических, культурных и других аспектах.",
+      "ejemplo": "Поскольку эти обычаи продолжают развиваться в таком глобализированном мире..."
+    },
+    {
+      "termino": "будущие",
+      "explicacion": "Качественное прилагательное. Который ещё наступит, принадлежащий времени, которое придёт после настоящего.",
+      "ejemplo": "Какие новые смыслы они создают для будущих поколений?"
     }
   ],
   "sustantivos_clave": [
     {
-      "termino": "традиции",
-      "explicacion": "Обычаи или практики, передающиеся из поколения в поколение.",
-      "ejemplo": "Сегодня мы исследуем мозаику традиций, которые иногда начинаются за недели до этого..."
+      "termino": "синкретизм",
+      "explicacion": "Отвлечённое существительное. Слияние различных верований, культур или практик, порождающее новое явление.",
+      "ejemplo": "И чтобы понять всю эту мозаику, есть ключевое слово. Синкретизм."
     },
     {
-      "termino": "синкретизм",
-      "explicacion": "Слияние или смешение различных верований, культур или практик.",
-      "ejemplo": "Синкретизм. Без него ничего не понять."
+      "termino": "традиции",
+      "explicacion": "Нарицательное существительное, множественное число. Совокупность обычаев, верований и практик, передаваемых из поколения в поколение.",
+      "ejemplo": "Сегодня мы исследуем мозаику традиций."
     },
     {
       "termino": "евангелизация",
-      "explicacion": "Процесс проповеди и распространения христианской веры.",
-      "ejemplo": "То есть, это была жесткая стратегия евангелизации..."
+      "explicacion": "Отвлечённое существительное. Действие по проповеди и распространению христианского евангелия.",
+      "ejemplo": "То есть, это была жесткая стратегия евангелизации, которая породила такие вещи, как послады."
     },
     {
-      "termino": "ритуал",
-      "explicacion": "Совокупность действий, совершаемых церемониально, обычно с символическим значением.",
-      "ejemplo": "Это коллективный ритуал очищения, который просто завораживает."
+      "termino": "покаяние",
+      "explicacion": "Отвлечённое существительное. Наказание или жертва, которую человек налагает на себя для искупления вины, часто в религиозном контексте.",
+      "ejemplo": "Но её изначальная история гораздо более суровая... Изначальная версия... была сплошным покаянием."
     },
     {
-      "termino": "очищение",
-      "explicacion": "Действие по очищению или освобождению от нечистот, часто в духовном или ритуальном смысле.",
-      "ejemplo": "Идея в том, чтобы изгнать всё плохое перед праздником Непорочного Зачатия."
+      "termino": "консьюмеризм",
+      "explicacion": "Отвлечённое существительное. Тенденция к чрезмерному приобретению товаров и услуг, часто под влиянием рекламы.",
+      "ejemplo": "На Санту смотрели как на... символ консьюмеризма из США."
     },
     {
       "termino": "сообщество",
-      "explicacion": "Группа людей, разделяющих интересы, территорию, культуру и т.д.",
+      "explicacion": "Отвлечённое существительное. Совокупность людей, разделяющих интересы, характеристики или общее пространство и имеющих чувство принадлежности.",
       "ejemplo": "Очень активный способ укрепления сообщества."
     }
   ],
   "expresiones_idiomaticas": [
     {
-      "termino": "приходить на ум",
-      "explicacion": "Выражение, означающее вспомнить что-то или спонтанно прийти к какой-либо мысли.",
-      "ejemplo": "Когда думаешь о Рождестве в Латинской Америке, первое, что приходит на ум..."
-    },
-    {
       "termino": "в полном смысле слова",
-      "explicacion": "Выражение, указывающее, что что-либо является полным, тотальным или сделанным со всеми своими характеристиками.",
+      "explicacion": "Выражение, означающее 'полноценный', 'настоящий' или 'соответствующий всем характеристикам' чего-либо.",
       "ejemplo": "Культурная битва в полном смысле слова."
     },
     {
-      "termino": "падать на пустую почву",
-      "explicacion": "Метафорическое выражение, означающее попасть в место, где ничего нет заранее или где нет восприимчивости.",
-      "ejemplo": "Подумаем, что католические традиции... не падали на пустую почву."
+      "termino": "падать на пустое место",
+      "explicacion": "Метафорическое выражение, означающее попасть в место или контекст, где ничего не существовало ранее, не встретить сопротивления или не найти основы.",
+      "ejemplo": "Подумаем, что католические традиции... не падали на пустое место."
     },
     {
-      "termino": "наложить поверх",
-      "explicacion": "Выражение, означающее наложить, поместить одну вещь поверх другой, иногда заменяя или покрывая.",
-      "ejemplo": "И празднование рождения Христа наложили прямо поверх праздников зимнего солнцестояния ацтеков..."
+      "termino": "наложить прямо поверх",
+      "explicacion": "Разговорное выражение, означающее наложить, заменить или навязать что-либо поверх другого, часто стратегическим образом.",
+      "ejemplo": "Празднование... наложили прямо поверх празднеств ацтекского зимнего солнцестояния."
+    },
+    {
+      "termino": "стартовать (в значении начинать)",
+      "explicacion": "Разговорное использование глагола 'стартовать' для обозначения 'начинать' или 'давать старт' чему-либо.",
+      "ejemplo": "Вот так всё и стартует. А потом, новая агинальдос."
     }
   ],
   "funciones_comunicativas": [
     {
-      "termino": "Описывать",
-      "explicacion": "Функция, заключающаяся в детализации характеристик, качеств или аспектов людей, предметов, мест или ситуаций.",
-      "ejemplo": "Люди делают фигурки дьяволов из бумаги, из проволоки, иногда даже из старого мусора, и поджигают их на улице."
+      "termino": "Описывать и характеризовать",
+      "explicacion": "Функция для представления качеств, черт и природы чего-либо или кого-либо.",
+      "ejemplo": "Рождество в Латинской Америке — это сложная мозаика традиций, смешивающая уникальную веру, историю и ритуалы."
     },
     {
-      "termino": "Сравнивать",
-      "explicacion": "Функция, устанавливающая сходства и различия между двумя или более элементами.",
-      "ejemplo": "И любопытно, что пока в Гватемале что-то жгут, в ту же самую дату в Колумбии зажигают тысячи свечей."
+      "termino": "Объяснять процессы и происхождение",
+      "explicacion": "Функция для разъяснения того, как что-то происходит или каковы его причины или историческое происхождение.",
+      "ejemplo": "Синкретизм объясняет слияние между католическими традициями, принесёнными испанцами, и существовавшими ранее индейскими и африканскими верованиями."
     },
     {
-      "termino": "Размышлять",
-      "explicacion": "Функция, выражающая глубокую мысль или размышление на тему, часто с философским или аналитическим оттенком.",
-      "ejemplo": "Какие ключевые элементы общности, веры удаётся сохранить? И, главное, какие новые смыслы они создают для будущих поколений?"
+      "termino": "Сопоставлять и сравнивать реальности",
+      "explicacion": "Функция для указания на различия, сходства или противопоставления между разными ситуациями, местами или эпохами.",
+      "ejemplo": "Пока в Гватемале сжигают дьявола, в Колумбии зажигают свечи; и пока в Мексике идёт 'битва' между Сантой и Волхвами, в Уругвае празднуют День семьи."
     }
   ],
   "palabras_clave": [
@@ -180,19 +180,19 @@
     "католические",
     "индейские",
     "слияние",
-    "посады",
+    "послады",
+    "Гватемала",
     "сожжение",
     "дьявол",
+    "Колумбия",
     "свечки",
-    "новена",
+    "новая",
     "подарки",
-    "Волхвы",
     "Санта-Клаус",
-    "парранды",
-    "ролики",
-    "светский",
-    "семья",
-    "глобализованный"
+    "Волхвы",
+    "сообщество",
+    "эволюция",
+    "глобализированный"
   ],
-  "narrativa": "La Navidad en latinoamérica\n\nCuando uno piensa en la Navidad en América Latina, lo primero que viene a la mente es, no sé, la fiesta del 24 de diciembre. Pero la verdad es que es un cuadro mucho, mucho más complejo.\n\nMuchísimo más. Hoy vamos a explorar un mosaico de tradiciones que a veces empiezan semanas antes, y que, bueno, mezclan de todo. Fe, historia y rituales que no se ven en ninguna otra parte.\n\nExacto. Y para entender todo este mosaico, hay una palabra clave. Sincretismo.\nSin ella no se entiende nada. \n\nTotalmente. \n\nPensemos que las tradiciones católicas que llegaron con los españoles en el siglo XV, no cayeron en un terreno vacío. Aquí ya había creencias indígenas, africanas, muy fuertes. Y lo que vemos hoy es esa fusión.\n\nY esa fusión empezó literalmente desde el primer día. La primera Navidad en el continente fue en 1492 en la Española. Pero el ejemplo que a mí me parece increíble es el de México.\n\nAh claro. Y la celebración del nacimiento de Cristo se puso justo encima de las fiestas del solsticio de invierno azteca, que celebraban el nacimiento de su dios de la guerra, Huitzilopochtli. O sea, una estrategia de evangelización brutal que dio origen a cosas como las posadas.\n\nFue la forma perfecta de decir, pueden seguir celebrando en esta fecha, pero ahora van a celebrar esto otro. Y ese patrón, pues se repite en todo el continente. \n\nClaro\n\nY hablando de inicios de temporada, algunos son bastante intensos.\nPor ejemplo, en Guatemala, la Navidad no empieza con villancicos, empieza con la quema del diablo el 7 de diciembre.\n\nEs un ritual de purificación colectiva que es fascinante. La idea es expulsar todo lo malo antes de la fiesta de la Inmaculada Concepción.\n\n¿Y cómo lo hacen?\n\nLa gente hace figuras de diablos con papel, con alambre, a veces hasta con basura vieja, y les prenden fuego en la calle. Su origen es del siglo XVI. Fíjate, se encendían fogatas para iluminar el paso de las procesiones.\n\nEspera, queman basura en las calles. Me pregunto, ¿cómo funciona eso en una ciudad moderna, con todas las regulaciones?\n\nBueno, es un desafío, pero la tradición es tan fuerte que se adapta. Ahora se hace en espacios más controlados o con figuras más pequeñas.\n\nEntiendo.\n\nY es curioso porque mientras en Guatemala queman cosas, justo en la misma fecha en Colombia encienden miles de velas. Es el día de las velitas. Así arranca todo.\n\nY después, la novena de aguinaldos.\n\nAh, la novena. Que parece una tradición súper dulce y familiar. Pero su historia original es bastante más severa, ¿no?\n\nUff Muchísimo más. La versión original del siglo XVIII la escribió un fraile ecuatoriano y era pura penitencia. Exigía cosas como, no sé, besar el suelo 33 veces.\n\n¿En serio?\n\nSí, sí. Era muy austera. Fue una moja colombiana, Bertilda Samper Acosta, quien a finales del siglo XIX la transformó.\n\nO sea, ella le metió música, un tono más alegre, y la convirtió en la fiesta familiar que conocemos hoy. Esa idea de modernizar una tradición me lleva a otro tema. ¿Quién trae los regalos?\nPorque no en todos lados es Papá Noel. Para nada. En Colombia es el niño Jesús.\nEn Chile tienen al viejito Pascuero. ¿Pero en México? En México la llegada de Santa Claus a mediados del siglo XX provocó un choque frontal con los reyes magos.\n\nUna batalla cultural en toda regla.\n\nTotalmente. A Santa se le veía como un invasor extranjero, un símbolo del consumismo de Estados Unidos que amenazaba la tradición católica del 6 de enero.\n\nImagino que la influencia de Estados Unidos, el marketing, todo eso fue muy fuerte. ¿Cómo terminó esa batalla?\n\nPues uno pensaría que una tradición aplastó a la otra. Pero lo que pasó fue más bien una tregua comercial.\n\nUna tregua, sí. Los comerciantes se dieron cuenta de algo muy simple. ¿Por qué иметь одну дату для подарков, если можно иметь две?\n\nClaro, tiene todo el sentido.\n\nAsí que muchas familias, sobre todo de clase media, adoptaron a las dos figuras. Hoy el árbol de Navidad convive perfectamente con el nacimiento tradicional.\n\nSe integraron.\n\nSe integró en lugar de reemplazar. Y esa capacidad de adaptación se ve por todas partes. En Puerto Rico, por ejemplo, tienen una de las navidades más largas del mundo, famosas por las parrandas.\n\nQue es una costumbre increíble. Es como asaltar amistosamente las casas de los vecinos en plena madrugada con música y fiesta. Una forma muy activa de reforzar la comunidad.\n\nSuena divertidísimo.\n\nO piensa en Venezuela, donde es costumbre ir a la misa de gallo en patines.\n\n¿Cómo?\n\nEn patines.\n\n¿De dónde sale eso?\n\nNo está muy claro el origen, pero parece que se popularizó en Caracas en los 50's. Y en el otro extremo tienes a Uruguay, un país muy secular, donde oficialmente el 25 de diciembre es el Día de la Familia. Le quitan el componente religioso para hacerlo más inclusivo.\n\nEntonces, hemos visto de todo. Desde quemar al diablo para purificarse, hasta batallas entre Santa y los reyes resueltas por el comercio. Queda claro que la Navidad Latina es de todo o menos una sola cosa.\nEstá viva.\n\nExactamente. Las tradiciones no son piezas de museo. Absorben la historia, la cultura local hasta el mercado.\nY esto nos deja una reflexión final.\n\nA ver.\n\nA medida que estas costumbres siguen evolucionando en un mundo tan globalizado, ¿Qué elementos centrales de comunidad, de fe logran conservarse? Y sobre todo, ¿Qué nuevos significados están creando para las futuras generaciones?\n"
+  "narrativa": ""
 }

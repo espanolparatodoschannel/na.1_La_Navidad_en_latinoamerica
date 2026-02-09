@@ -8,168 +8,137 @@
   "conectores_logicos": [
     {
       "termino": "Aber",
-      "explicacion": "Bindewort des Gegensatzes oder der Einschränkung. Führt eine Idee ein, die einer vorherigen Aussage widerspricht oder sie einschränkt.",
-      "ejemplo": "Aber in Wirklichkeit ist es ein viel, viel komplexeres Bild."
+      "explicacion": "Adversative oder kontrastierende Konjunktion. Führt eine Idee ein, die einer vorherigen Aussage widerspricht oder sie einschränkt.",
+      "ejemplo": "Wenn man an Weihnachten in Lateinamerika denkt... ist es das Fest am 24. Aber in Wirklichkeit ist es ein viel, viel komplexeres Bild."
     },
     {
       "termino": "Und",
-      "explicacion": "Bindewort der Addition oder Aufzählung. Verbindet ähnliche Elemente oder Ideen.",
-      "ejemplo": "Glaube, Geschichte und Rituale, die man sonst nirgendwo sieht."
+      "explicacion": "Kopulative oder additive Konjunktion. Fügt ähnliche Informationen hinzu oder setzt die Hauptidee fort.",
+      "ejemplo": "Glaube, Geschichte und Rituale, die man nirgendwo sonst sieht. Und um dieses ganze Mosaik zu verstehen, gibt es ein Schlüsselwort."
     },
     {
-      "termino": "Weil",
-      "explicacion": "Bindewort der Ursache oder des Grundes. Führt die Erklärung für etwas ein.",
-      "ejemplo": "Weil es nicht überall der Weihnachtsmann ist."
-    },
-    {
-      "termino": "Also",
-      "explicacion": "Bindewort der Erklärung oder Umformulierung. Wird verwendet, um etwas zu verdeutlichen oder präziser zu sagen.",
-      "ejemplo": "Also, eine brutale Evangelisierungsstrategie, die zu Dingen wie den 'Posadas' geführt hat."
+      "termino": "Zum Beispiel",
+      "explicacion": "Konjunktion, die ein spezifisches Beispiel einführt, um eine allgemeine Aussage zu veranschaulichen oder zu erklären.",
+      "ejemplo": "Und wenn wir über den Saisonstart sprechen, sind einige ziemlich intensiv. Zum Beispiel in Guatemala..."
     },
     {
       "termino": "Also",
-      "explicacion": "Bindewort der Folge oder Schlussfolgerung. Zeigt eine Schlussfolgerung oder das Ergebnis von etwas an.",
-      "ejemplo": "Also, wir haben von allem etwas gesehen."
+      "explicacion": "Erklärende oder umformulierende Konjunktion. Wird verwendet, um etwas zu klären, zu erklären oder anders auszudrücken.",
+      "ejemplo": "...sie feierten die Geburt ihres Kriegsgottes... Also, eine brutale Evangelisierungsstrategie."
     },
     {
       "termino": "Also",
-      "explicacion": "Bindewort der Folge. Führt das Ergebnis oder die Wirkung einer vorherigen Handlung ein.",
-      "ejemplo": "Also haben viele Familien, vor allem aus der Mittelschicht, beide Figuren übernommen."
+      "explicacion": "Konsekutive Konjunktion. Zeigt die logische Folge oder das Ergebnis des zuvor Gesagten an.",
+      "ejemplo": "Die Händler haben etwas ganz Einfaches erkannt... Also haben viele Familien... beide Figuren übernommen."
+    },
+    {
+      "termino": "Also",
+      "explicacion": "Abschließende oder zusammenfassende Konjunktion. Leitet eine Schlussfolgerung oder einen Übergang zu einer Zusammenfassung oder Schlussbetrachtung ein.",
+      "ejemplo": "Also, wir haben alles Mögliche gesehen. Vom Teufelsverbrennen... bis zu Schlachten zwischen Santa und den Heiligen Drei Königen..."
     }
   ],
   "verbos": [
     {
-      "termino": "denken",
-      "explicacion": "Verb, das den Prozess des Nachdenkens oder Überlegens bezeichnet.",
-      "ejemplo": "Wenn man an Weihnachten in Lateinamerika denkt..."
-    },
-    {
-      "termino": "feiern",
-      "explicacion": "Verb, das bedeutet, ein Ereignis mit festlichen Aktivitäten oder Ritualen zu begehen.",
-      "ejemplo": "...können sie an diesem Datum weiter feiern, aber jetzt werden sie dieses andere feiern."
-    },
-    {
-      "termino": "anfangen",
-      "explicacion": "Verb, das den Beginn einer Handlung oder eines Prozesses anzeigt.",
-      "ejemplo": "...einige sind ziemlich intensiv. Zum Beispiel fängt in Guatemala Weihnachten nicht mit Weihnachtsliedern an..."
-    },
-    {
-      "termino": "verstehen",
-      "explicacion": "Verb, das bedeutet, die Bedeutung von etwas zu begreifen oder zu erfassen.",
-      "ejemplo": "Und um dieses ganze Mosaik zu verstehen, gibt es ein Schlüsselwort."
+      "termino": "erkunden",
+      "explicacion": "Transitives Verb. Bedeutet, ein Thema oder einen Ort genau zu untersuchen, zu erforschen oder zu durchstreifen.",
+      "ejemplo": "Heute werden wir ein Mosaik von Traditionen erkunden."
     },
     {
       "termino": "vermischen",
-      "explicacion": "Verb, das bedeutet, verschiedene Elemente zu kombinieren oder zu vereinen.",
-      "ejemplo": "...die, na ja, alles vermischen. Glaube, Geschichte und Rituale..."
+      "explicacion": "Transitives Verb. Bedeutet, verschiedene Elemente zu kombinieren oder zu vereinen.",
+      "ejemplo": "...Traditionen, die... alles Mögliche vermischen. Glaube, Geschichte und Rituale..."
     },
     {
-      "termino": "verwandeln",
-      "explicacion": "Verb, das bedeutet, die Form, das Aussehen oder die Natur von etwas zu verändern.",
-      "ejemplo": "...hat sie verwandelt. Also, sie hat Musik reingebracht, einen fröhlicheren Ton..."
+      "termino": "verwandelte",
+      "explicacion": "Transitives Verb. Bedeutet, die Form, das Aussehen oder die Natur von etwas auf bemerkenswerte Weise zu verändern.",
+      "ejemplo": "Es war eine kolumbianische Nonne... die... sie verwandelte."
+    },
+    {
+      "termino": "verursachte",
+      "explicacion": "Transitives Verb. Bedeutet, etwas zu verursachen, auszulösen oder den Ursprung für etwas zu geben, typischerweise eine Wirkung oder Reaktion.",
+      "ejemplo": "In Mexiko hat die Ankunft von Santa Claus... einen Frontalzusammenstoß mit den Heiligen Drei Königen verursacht."
+    },
+    {
+      "termino": "koexistiert",
+      "explicacion": "Intransitives Verb. Bedeutet, in Gemeinschaft mit anderen zu leben oder friedlich nebeneinander zu existieren.",
+      "ejemplo": "Heute koexistiert der Weihnachtsbaum perfekt mit der traditionellen Krippe."
+    },
+    {
+      "termino": "erhalten bleiben",
+      "explicacion": "Reflexives Verb. Bedeutet, bestehen zu bleiben, fortzudauern oder unverändert oder unbeschädigt zu bleiben.",
+      "ejemplo": "Welche zentralen Elemente... können sich erhalten bleiben?"
     }
   ],
-  "adjetivos": [
-    {
-      "termino": "komplex",
-      "explicacion": "Adjektiv, das etwas mit vielen miteinander verbundenen Teilen beschreibt, das schwer zu verstehen oder zu analysieren ist.",
-      "ejemplo": "Aber in Wirklichkeit ist es ein viel, viel komplexeres Bild."
-    },
-    {
-      "termino": "stark",
-      "explicacion": "Adjektiv, das Intensität, Festigkeit oder starke Präsenz anzeigt.",
-      "ejemplo": "Hier gab es schon sehr starke indigene, afrikanische Glaubensvorstellungen."
-    },
-    {
-      "termino": "unglaublich",
-      "explicacion": "Adjektiv, das etwas so Außergewöhnliches ausdrückt, dass man es kaum glauben kann.",
-      "ejemplo": "Aber das Beispiel, das mir unglaublich erscheint, ist das von Mexiko."
-    },
-    {
-      "termino": "brutal",
-      "explicacion": "Umgangssprachliches Adjektiv, das etwas sehr Intensives, Einschneidendes oder Extremes bezeichnet.",
-      "ejemplo": "Also, eine brutale Evangelisierungsstrategie, die zu Dingen wie den 'Posadas' geführt hat."
-    },
-    {
-      "termino": "streng",
-      "explicacion": "Adjektiv, das etwas Schlichtes, ohne Luxus oder Verzierungen beschreibt, manchmal auch hart.",
-      "ejemplo": "Die Originalversion aus dem 18. Jahrhundert... war sehr streng."
-    },
-    {
-      "termino": "säkular",
-      "explicacion": "Adjektiv, das sich auf das Nicht-Religiöse, das Weltliche oder Zivile bezieht.",
-      "ejemplo": "...hast du Uruguay, ein sehr säkulares Land, wo offiziell der 25. Dezember der Tag der Familie ist."
-    }
-  ],
+  "adjetivos": [],
   "sustantivos_clave": [
     {
-      "termino": "Traditionen",
-      "explicacion": "Bräuche oder Praktiken, die von Generation zu Generation weitergegeben werden.",
-      "ejemplo": "Heute werden wir ein Mosaik von Traditionen erkunden, die manchmal Wochen vorher anfangen..."
+      "termino": "Synkretismus",
+      "explicacion": "Abstraktes Substantiv. Verschmelzung verschiedener Glaubensvorstellungen, Kulturen oder Praktiken, die zu etwas Neuem führt.",
+      "ejemplo": "Und um dieses ganze Mosaik zu verstehen, gibt es ein Schlüsselwort. Synkretismus."
     },
     {
-      "termino": "Synkretismus",
-      "explicacion": "Verschmelzung oder Vermischung verschiedener Glaubensvorstellungen, Kulturen oder Praktiken.",
-      "ejemplo": "Synkretismus. Ohne ihn versteht man nichts."
+      "termino": "Traditionen",
+      "explicacion": "Gemeinsames Substantiv, Plural. Gesamtheit von Bräuchen, Glaubensvorstellungen und Praktiken, die von Generation zu Generation weitergegeben werden.",
+      "ejemplo": "Heute werden wir ein Mosaik von Traditionen erkunden."
     },
     {
       "termino": "Evangelisierung",
-      "explicacion": "Prozess der Verkündigung und Verbreitung des christlichen Glaubens.",
-      "ejemplo": "Also, eine brutale Evangelisierungsstrategie..."
+      "explicacion": "Abstraktes Substantiv. Handlung, das christliche Evangelium zu predigen und zu verbreiten.",
+      "ejemplo": "Also, eine brutale Evangelisierungsstrategie, die Dingen wie den 'Posadas' ihren Ursprung gab."
     },
     {
-      "termino": "Ritual",
-      "explicacion": "Reihe von Handlungen, die zeremoniell ausgeführt werden, meist mit symbolischer Bedeutung.",
-      "ejemplo": "Es ist ein faszinierendes Ritual der kollektiven Reinigung."
+      "termino": "Buße",
+      "explicacion": "Abstraktes Substantiv. Strafe oder Opfer, das sich eine Person selbst auferlegt, um eine Schuld zu sühnen, häufig in religiösen Kontexten.",
+      "ejemplo": "Aber ihre ursprüngliche Geschichte ist viel strenger... Die Originalversion... war reine Buße."
     },
     {
-      "termino": "Reinigung",
-      "explicacion": "Handlung, etwas von Unreinheiten zu befreien, oft im spirituellen oder rituellen Sinn.",
-      "ejemplo": "Die Idee ist, alles Schlechte vor dem Fest der Unbefleckten Empfängnis zu vertreiben."
+      "termino": "Konsumismus",
+      "explicacion": "Abstraktes Substantiv. Tendenz, Waren und Dienstleistungen übermäßig zu erwerben, oft durch Werbung beeinflusst.",
+      "ejemplo": "Santa wurde gesehen als... ein Symbol des US-amerikanischen Konsumismus."
     },
     {
       "termino": "Gemeinschaft",
-      "explicacion": "Gruppe von Menschen, die Interessen, Territorium, Kultur usw. teilen.",
+      "explicacion": "Abstraktes Substantiv. Gruppe von Menschen, die Interessen, Merkmale oder einen gemeinsamen Raum teilen und ein Zugehörigkeitsgefühl haben.",
       "ejemplo": "Eine sehr aktive Art, die Gemeinschaft zu stärken."
     }
   ],
   "expresiones_idiomaticas": [
     {
-      "termino": "in den Sinn kommen",
-      "explicacion": "Ausdruck, der bedeutet, sich an etwas zu erinnern oder spontan eine Idee zu haben.",
-      "ejemplo": "Wenn man an Weihnachten in Lateinamerika denkt, kommt einem als Erstes in den Sinn..."
-    },
-    {
-      "termino": "in voller Form / im vollen Sinne",
-      "explicacion": "Ausdruck, der anzeigt, dass etwas vollständig, total oder mit allen seinen Merkmalen geschieht.",
-      "ejemplo": "Ein Kulturkampf im vollen Sinne."
+      "termino": "in vollem Umfang / im wahrsten Sinne des Wortes",
+      "explicacion": "Redewendung, die 'vollständig', 'echt' oder 'etwas, das alle Merkmale von etwas erfüllt' bedeutet.",
+      "ejemplo": "Eine kulturelle Schlacht im wahrsten Sinne des Wortes."
     },
     {
       "termino": "auf leeren Boden fallen",
-      "explicacion": "Metaphorischer Ausdruck, der bedeutet, an einen Ort zu kommen, wo nichts Vorheriges existiert oder wo keine Aufnahmebereitschaft herrscht.",
+      "explicacion": "Metaphorische Redewendung, die bedeutet, an einen Ort oder Kontext zu gelangen, wo nichts Vorbestehendes ist, keinen Widerstand zu finden oder keine Basis zu haben.",
       "ejemplo": "Denken wir daran, dass die katholischen Traditionen... nicht auf leeren Boden fielen."
     },
     {
-      "termino": "darüberstülpen / darüberlegen",
-      "explicacion": "Ausdruck, der bedeutet, etwas über etwas anderes zu legen, manchmal ersetzend oder verdeckend.",
-      "ejemplo": "Und die Feier der Geburt Christi wurde einfach über die Feste der Wintersonnenwende gestülpt..."
+      "termino": "direkt darüberstülpen",
+      "explicacion": "Umgangssprachliche Redewendung, die bedeutet, etwas über etwas anderes zu legen, zu ersetzen oder strategisch durchzusetzen.",
+      "ejemplo": "Die Feier... wurde direkt über die Feste der aztekischen Wintersonnenwende gestülpt."
+    },
+    {
+      "termino": "anlaufen (im Sinne von beginnen)",
+      "explicacion": "Umgangssprachliche Verwendung des Verbs 'anlaufen' für 'anfangen' oder 'den Start von etwas geben'.",
+      "ejemplo": "So läuft alles an. Und danach, die 'Novena de Aguinaldos'."
     }
   ],
   "funciones_comunicativas": [
     {
-      "termino": "Beschreiben",
-      "explicacion": "Funktion, die darin besteht, Merkmale, Eigenschaften oder Aspekte von Personen, Objekten, Orten oder Situationen zu detaillieren.",
-      "ejemplo": "Die Leute machen Figuren von Teufeln aus Papier, aus Draht, manchmal sogar aus altem Müll und zünden sie auf der Straße an."
+      "termino": "Beschreiben und charakterisieren",
+      "explicacion": "Funktion, um die Eigenschaften, Merkmale und die Natur von etwas oder jemandem darzustellen.",
+      "ejemplo": "Weihnachten in Lateinamerika ist ein komplexes Mosaik von Traditionen, das Glauben, Geschichte und einzigartige Rituale vermischt."
     },
     {
-      "termino": "Vergleichen",
-      "explicacion": "Funktion, die Ähnlichkeiten und Unterschiede zwischen zwei oder mehr Elementen herstellt.",
-      "ejemplo": "Und es ist kurios, denn während in Guatemala Dinge verbrannt werden, zünden genau am selben Datum in Kolumbien tausende Kerzen an."
+      "termino": "Prozesse und Ursprünge erklären",
+      "explicacion": "Funktion, um zu klären, wie Dinge geschehen oder was ihre historische Ursache oder Herkunft ist.",
+      "ejemplo": "Der Synkretismus erklärt die Verschmelzung zwischen den von den Spaniern gebrachten katholischen Traditionen und den bereits existierenden indigenen und afrikanischen Glaubensvorstellungen."
     },
     {
-      "termino": "Reflektieren",
-      "explicacion": "Funktion, die ein tiefes Nachdenken oder eine Überlegung zu einem Thema ausdrückt, oft mit philosophischem oder analytischem Ton.",
-      "ejemplo": "Welche zentralen Elemente von Gemeinschaft, von Glauben schaffen sie es zu bewahren? Und vor allem, welche neuen Bedeutungen schaffen sie für die zukünftigen Generationen?"
+      "termino": "Realitäten gegenüberstellen und vergleichen",
+      "explicacion": "Funktion, um Unterschiede, Ähnlichkeiten oder Gegensätze zwischen verschiedenen Situationen, Orten oder Zeiten aufzuzeigen.",
+      "ejemplo": "Während man in Guatemala den Teufel verbrennt, zündet man in Kolumbien Kerzen an; und während es in Mexiko eine 'Schlacht' zwischen Santa und den Heiligen Drei Königen gibt, feiert man in Uruguay den Tag der Familie."
     }
   ],
   "palabras_clave": [
@@ -181,18 +150,18 @@
     "indigen",
     "Verschmelzung",
     "Posadas",
+    "Guatemala",
     "Verbrennung",
     "Teufel",
+    "Kolumbien",
     "Lichterfest",
-    "Novene",
+    "Novena",
     "Geschenke",
-    "Heilige Drei Könige",
     "Weihnachtsmann",
-    "Parrandas",
-    "Rollschuhe",
-    "säkular",
-    "Familie",
+    "Heilige Drei Könige",
+    "Gemeinschaft",
+    "Evolution",
     "globalisiert"
   ],
-  "narrativa": "La Navidad en latinoamérica\n\nCuando uno piensa en la Navidad en América Latina, lo primero que viene a la mente es, no sé, la fiesta del 24 de diciembre. Pero la verdad es que es un cuadro mucho, mucho más complejo.\n\nMuchísimo más. Hoy vamos a explorar un mosaico de tradiciones que a veces empiezan semanas antes, y que, bueno, mezclan de todo. Fe, historia y rituales que no se ven en ninguna otra parte.\n\nExacto. Y para entender todo este mosaico, hay una palabra clave. Sincretismo.\nSin ella no se entiende nada. \n\nTotalmente. \n\nPensemos que las tradiciones católicas que llegaron con los españoles en el siglo XV, no cayeron en un terreno vacío. Aquí ya había creencias indígenas, africanas, muy fuertes. Y lo que vemos hoy es esa fusión.\n\nY esa fusión empezó literalmente desde el primer día. La primera Navidad en el continente fue en 1492 en la Española. Pero el ejemplo que a mí me parece increíble es el de México.\n\nAh claro. Y la celebración del nacimiento de Cristo se puso justo encima de las fiestas del solsticio de invierno azteca, que celebraban el nacimiento de su dios de la guerra, Huitzilopochtli. O sea, una estrategia de evangelización brutal que dio origen a cosas como las posadas.\n\nFue la forma perfecta de decir, pueden seguir celebrando en esta fecha, pero ahora van a celebrar esto otro. Y ese patrón, pues se repite en todo el continente. \n\nClaro\n\nY hablando de inicios de temporada, algunos son bastante intensos.\nPor ejemplo, en Guatemala, la Navidad no empieza con villancicos, empieza con la quema del diablo el 7 de diciembre.\n\nEs un ritual de purificación colectiva que es fascinante. La idea es expulsar todo lo malo antes de la fiesta de la Inmaculada Concepción.\n\n¿Y cómo lo hacen?\n\nLa gente hace figuras de diablos con papel, con alambre, a veces hasta con basura vieja, y les prenden fuego en la calle. Su origen es del siglo XVI. Fíjate, se encendían fogatas para iluminar el paso de las procesiones.\n\nEspera, queman basura en las calles. Me pregunto, ¿cómo funciona eso en una ciudad moderna, con todas las regulaciones?\n\nBueno, es un desafío, pero la tradición es tan fuerte que se adapta. Ahora se hace en espacios más controlados o con figuras más pequeñas.\n\nEntiendo.\n\nY es curioso porque mientras en Guatemala queman cosas, justo en la misma fecha en Colombia encienden miles de velas. Es el día de las velitas. Así arranca todo.\n\nY después, la novena de aguinaldos.\n\nAh, la novena. Que parece una tradición súper dulce y familiar. Pero su historia original es bastante más severa, ¿no?\n\nUff Muchísimo más. La versión original del siglo XVIII la escribió un fraile ecuatoriano y era pura penitencia. Exigía cosas como, no sé, besar el suelo 33 veces.\n\n¿En serio?\n\nSí, sí. Era muy austera. Fue una moja colombiana, Bertilda Samper Acosta, quien a finales del siglo XIX la transformó.\n\nO sea, ella le metió música, un tono más alegre, y la convirtió en la fiesta familiar que conocemos hoy. Esa idea de modernizar una tradición me lleva a otro tema. ¿Quién trae los regalos?\nPorque no en todos lados es Papá Noel. Para nada. En Colombia es el niño Jesús.\nEn Chile tienen al viejito Pascuero. ¿Pero en México? En México la llegada de Santa Claus a mediados del siglo XX provocó un choque frontal con los reyes magos.\n\nUna batalla cultural en toda regla.\n\nTotalmente. A Santa se le veía como un invasor extranjero, un símbolo del consumismo de Estados Unidos que amenazaba la tradición católica del 6 de enero.\n\nImagino que la influencia de Estados Unidos, el marketing, todo eso fue muy fuerte. ¿Cómo terminó esa batalla?\n\nPues uno pensaría que una tradición aplastó a la otra. Pero lo que pasó fue más bien una tregua comercial.\n\nUna tregua, sí. Los comerciantes se dieron cuenta de algo muy simple. ¿Por qué tener una sola fecha para regalar si podían tener dos?\n\nClaro, tiene todo el sentido.\n\nAsí que muchas familias, sobre todo de clase media, adoptaron a las dos figuras. Hoy el árbol de Navidad convive perfectamente con el nacimiento tradicional.\n\nSe integraron.\n\nSe integró en lugar de reemplazar. Y esa capacidad de adaptación se ve por todas partes. En Puerto Rico, por ejemplo, tienen una de las navidades más largas del mundo, famosas por las parrandas.\n\nQue es una costumbre increíble. Es como asaltar amistosamente las casas de los vecinos inmitten der Nacht mit Musik und Feier. Una forma muy activa de reforzar la comunidad.\n\nSuena divertidísimo.\n\nO piensa en Venezuela, donde es costumbre ir a la misa de gallo en patines.\n\n¿Cómo?\n\nEn patines.\n\n¿De dónde sale eso?\n\nNo está muy claro el origen, pero parece que se popularizó en Caracas en los 50's. Y en el otro extremo tienes a Uruguay, un país muy secular, donde oficialmente el 25 de diciembre es el Día de la Familia. Le quitan el componente religioso para hacerlo más inclusivo.\n\nEntonces, hemos visto de todo. Desde quemar al diablo para purificarse, hasta batallas entre Santa y los reyes resueltas por el comercio. Queda claro que la Navidad Latina es de todo o menos una sola cosa.\nEstá viva.\n\nExactamente. Las tradiciones no son piezas de museo. Absorben la historia, la cultura local hasta el mercado.\nY esto nos deja una reflexión final.\n\nA ver.\n\nA medida que estas costumbres siguen evolucionando en un mundo tan globalizado, ¿Qué elementos centrales de comunidad, de fe logran conservarse? Y sobre todo, ¿Qué nuevos significados están creando para las futuras generaciones?\n"
+  "narrativa": ""
 }
